@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleClean – Laundry Sepatu Premium</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">Sole<span>Clean</span></div>
+        <ul>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#proses">Proses</a></li>
+            <li><a href="#testimoni">Ulasan</a></li>
+            <li><a href="#order" class="nav-cta">Pesan Sekarang</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-left">
+            <div class="hero-tag">Laundry Sepatu Premium #1</div>
+            <h1>BERSIH<br>BAGAI<br><span class="accent">BARU.</span></h1>
+
+            <p class="hero-sub">
+                Kami merawat setiap pasang sepatu kesayanganmu dengan teknik cuci profesional, bahan ramah lingkungan, dan penuh cinta.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#order" class="btn-primary">Pesan Sekarang</a>
+                <a href="#layanan" class="btn-ghost">Lihat Layanan</a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="hero-shoe-bg"></div>
+
+            <div class="hero-stat s1">1.200+ Sepatu Dicuci</div>
+
+            <div class="hero-shoe">👟</div>
+
+            <div class="hero-stat s2">
+                <strong>4.9★</strong> Rating Pelanggan
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+        <div class="marquee-inner">
+            <span>CUCI SEPATU</span>
+            <span>DEEP CLEANING</span>
+            <span>REPAINT & RESTORE</span>
+            <span>ANTI JAMUR</span>
+        </div>
+    </div>
+
+    <!-- LAYANAN -->
+    <section class="section" id="layanan">
+
+        <div class="section-header">
+            <div>
+                <div class="section-tag">Paket Layanan</div>
+                <div class="section-title">
+                    PILIH YANG<br> TEPAT
+                    <br> UNTUKMU
+                </div>
+            </div>
+
+            <p class="section-sub">
+                Setiap paket dirancang untuk kebutuhan yang berbeda.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="svc-icon">🧼</div>
+                <div class="svc-title">Basic Wash</div>
+
+                <p class="svc-desc">
+                    Cocok untuk sepatu sehari-hari.
+                </p>
+
+                <div class="svc-price">
+                    Rp 25.000 <small>/ pasang</small>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="svc-icon">✨</div>
+                <div class="svc-title">Deep Clean</div>
+
+                <p class="svc-desc">
+                    Untuk sepatu kotor parah.
+                </p>
+
+                <div class="svc-price">
+                    Rp 50.000 <small>/ pasang</small>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="svc-icon">🎨</div>
+                <div class="svc-title">Full Restore</div>
+
+                <p class="svc-desc">
+                    Restorasi lengkap seperti baru lagi.
+                </p>
+
+                <div class="svc-price">
+                    Rp 120.000 <small>/ pasang</small>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-bottom">
+            <span>© 2025 SoleClean.</span>
+            <span>Made with ❤️</span>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        document.querySelectorAll('.reveal')
+            .forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
